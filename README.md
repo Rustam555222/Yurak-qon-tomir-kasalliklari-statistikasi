@@ -1,0 +1,1 @@
+# Yurak-qon-tomir-kasalliklari-statistikasi
